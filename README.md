@@ -33,11 +33,11 @@
 
 | 프로젝트 | 서비스 | 담당 및 핵심 경험 |
 | --- | --- | --- |
-| **[DVA](https://github.com/hantawon123/dver-dva)** | AI 전화 상담·택배 접수 | **Backend·인프라** · 주문·결제 복구, MSA 전환, CI/CD·관제 |
-| **[MODERA](https://github.com/hantawon123/MODERA)** | 스크린샷 기반 지식 관리 | **Backend** · 비동기 분석 연동, 트랜잭션 개선·부하 검증 |
-| **[FitBox](https://github.com/hantawon123/FitBox)** | 맞춤 식단 주문·구독 앱 | **Backend·Android** · 주문·구독 및 NFC 픽업 연동 |
-| **[Don't Touch Mine](https://github.com/hantawon123/Dont-touch-mine-public)**<br><sub>STOVE 배포 준비 중</sub> | 멀티플레이 숨기기·찾기 게임 | **Game Server·Backend** · 서버 최적화, 재접속·AI 하이라이트 |
-| **[Absorber](https://github.com/kookmin-sw/capstone-2023-49)** | 성장형 2D 액션 게임 | **Unity Client** · 플레이어 조작, 레벨업·강화 시스템 |
+| **[DVA](https://github.com/hantawon123/dver-dva)** | AI 전화 상담·택배 접수 | **Backend·인프라** · 주문·결제 멱등 처리와 장애 복구<br>5개 서비스 MSA 전환, 이벤트 정합성 검증·CI/CD·관제 |
+| **[Don't Touch Mine](https://github.com/hantawon123/Dont-touch-mine-public)**<br><sub>STOVE 배포 준비 중</sub> | 멀티플레이 숨기기·찾기 게임 | **Game Server·Backend** · 전용 서버 최적화·참가자 재접속<br>AI 하이라이트 시간 제한·오류 시 대체 처리 구현 |
+| **[MODERA](https://github.com/hantawon123/MODERA)** | 스크린샷 기반 지식 관리 | **Backend** · 서비스·DB 설계, Redis Streams 비동기 분석 연동<br>외부 인증·DB 트랜잭션 분리, k6 부하 테스트로 성능 검증 |
+| **[FitBox](https://github.com/hantawon123/FitBox)** | 맞춤 식단 주문·구독 앱 | **Backend·Android** · 날짜별 주문·반복 구독과 앱 화면 연동<br>관리자·사용자 주문 상태 통일, NFC 픽업 조건 검증 |
+| **[Absorber](https://github.com/kookmin-sw/capstone-2023-49)** | 성장형 2D 액션 게임 | **Unity Client** · 플레이어 이동·애니메이션, 체력·경험치 HUD<br>중복 없는 강화 후보 생성, 능력치 적용·전투 재개 구현 |
 
 ## 🛠️ Tech stack
 
@@ -117,7 +117,7 @@ C# · Unity · Photon Fusion
 | 수상일 | 공모전·대회 | 수상 내역 | 프로젝트명 | 수여 기관 |
 | :---: | --- | :---: | --- | --- |
 | 2026.06.26 | 삼성청년 SW·AI 아카데미 1학기 | 1학기 성적우수상 · 종합성적 구미5반 3등 | — | 삼성전자주식회사 |
-| 2026.07.26 | 제3회 글로벌 데이터 해커톤 DIVE 2026 | 부산교통공사·짐캐리 부문 1등 | 같이가요 | 부산광역시 |
+| 2026.07.26 | 제3회 글로벌 데이터 해커톤 DIVE 2026 | 부산교통공사·짐캐리 부문 1등 | 같이타요 | 부산광역시 |
 | 2026.08.10 | 삼성청년 SW·AI 아카데미 팀 프로젝트 | 공통프로젝트 우수상 | MODERA | 삼성전자주식회사 |
 | 2026.09.28 | 삼성청년 SW·AI 아카데미 팀 프로젝트 | 특화프로젝트 우수상 | Don’t Touch Mine | 삼성전자주식회사 |
 
